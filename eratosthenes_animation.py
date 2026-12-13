@@ -1,6 +1,6 @@
 from manim import *
 
-class Erathosthenes(Scene):
+class Eratosthenes(Scene):
     def construct(self):
         # Algorithm data
         max = 101
