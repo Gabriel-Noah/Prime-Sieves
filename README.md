@@ -1,4 +1,6 @@
 # Prime Sieves
+Prime Sieving is the process of of taking a set of integers and removing composite numbers until you are left with a set of prime numbers.  
+I have implemented a few of these algorithms in python as well as animated some of them using Manim, a python based math animation software.
 
 ### Eratosthenes
 Simplest Prime Sieving technique that starts with a set of integers and removes factors of known primes.
